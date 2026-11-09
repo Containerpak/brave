@@ -4,7 +4,7 @@
   "name": "Brave",
   "description": "Fast browser with privacy protections.",
   "version": "1.95.101",
-  "image": "ghcr.io/containerpak/brave@sha256:2ff691f188bfbb70a1cfeb9bf4a101f719708f1c570c987249ad3f6a4f3926d7",
+  "image": "ghcr.io/containerpak/brave@sha256:acb70ee632e01d7680b65f4168cad9db27f3997a70a4f5090a0e9858cdc01d23",
   "runtime_sources": [
     {
       "name": "brave-browser_1.95.101_amd64.deb",
